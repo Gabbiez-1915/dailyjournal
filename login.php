@@ -128,23 +128,12 @@ if(isset($_SESSION["username"])){
             return;
         }
 
-        if (user !== "admin") {
-            errorMsg.textContent = "Username Salah!";
-            event.preventDefault();
-            return;
-        }
-
         if (pass === "") {
             errorMsg.textContent = "Password tidak boleh kosong!";
             event.preventDefault();
             return;
         }
 
-        if (pass !== "123456") {
-            errorMsg.textContent = "Password Salah!";
-            event.preventDefault();
-            return;
-        }
     });
     </script>
 

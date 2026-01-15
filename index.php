@@ -284,128 +284,53 @@ include "koneksi.php";
           <div class="col-md">
             <div id="carouselExampleIndicators" class="carousel slide">
               <div class="carousel-indicators">
+                <?php
+                $sql = "SELECT * FROM gallery ORDER BY tanggal DESC";
+                $hasil = $conn->query($sql); 
+
+                $i = 0;
+
+                while($row = $hasil->fetch_assoc()){
+                  $active_class = ($i == 0) ? 'active' : '';
+                  $aria_current = ($i == 0) ? 'aria-current="true"' : '';
+
+                ?>
+                
                 <button
                   type="button"
                   data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="0"
-                  class="active"
-                  aria-current="true"
-                  aria-label="Slide 1"
+                  data-bs-slide-to="<?= $i ?>"
+                  class="<?= $active_class ?>"
+                  aria-current="<?= $aria_current ?>"
+                  aria-label="Slide <?= $i + 1 ?>"
                 ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="1"
-                  aria-label="Slide 2"
-                ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="2"
-                  aria-label="Slide 3"
-                ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="3"
-                  aria-label="Slide 4"
-                ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="4"
-                  aria-label="Slide 5"
-                ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="5"
-                  aria-label="Slide 6"
-                ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="6"
-                  aria-label="Slide 7"
-                ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="7"
-                  aria-label="Slide 8"
-                ></button>
-                <button
-                  type="button"
-                  data-bs-target="#carouselExampleIndicators"
-                  data-bs-slide-to="8"
-                  aria-label="Slide 9"
-                ></button>
+
+                <?php
+                  $i++;
+                }
+                ?>
               </div>
-              <div class="carousel-inner">
-                <div class="carousel-item active">
-                  <img
-                    src="assets/img/Hyper.jpg"
-                    class="d-block w-100"
-                    alt="Hyperliquid"
-                  />
+                <div class="carousel-inner">
+                  <?php
+                    $hasil->data_seek(0);
+                    
+                    $i = 0;
+                    while($row = $hasil->fetch_assoc()){
+                        $active_class = ($i == 0) ? 'active' : '';
+                  ?>
+                    <div class="carousel-item <?= $active_class ?>">
+                      <img
+                        src="assets/img/<?= $row["gambar"]?>"
+                        class="d-block w-100"
+                        alt="Gallery"
+                      />
+                    </div>
+                  <?php
+                    $i++;
+                  }
+                  ?>
                 </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/Solana.jpg"
-                    class="d-block w-100"
-                    alt="Solana"
-                  />
-                </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/aster.jpg"
-                    class="d-block w-100"
-                    alt="Aster"
-                  />
-                </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/porsche.jpg"
-                    class="d-block w-100"
-                    alt="Aster"
-                  />
-                </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/porsche2"
-                    class="d-block w-100"
-                    alt="Aster"
-                  />
-                </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/porsche3"
-                    class="d-block w-100"
-                    alt="Aster"
-                  />
-                </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/zx.jpeg"
-                    class="d-block w-100"
-                    alt="Aster"
-                  />
-                </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/r6.jpg"
-                    class="d-block w-100"
-                    alt="Aster"
-                  />
-                </div>
-                <div class="carousel-item">
-                  <img
-                    src="assets/img/r1m.jpg"
-                    class="d-block w-100"
-                    alt="Aster"
-                  />
-                </div>
-              </div>
+              
               <button
                 class="carousel-control-prev"
                 type="button"

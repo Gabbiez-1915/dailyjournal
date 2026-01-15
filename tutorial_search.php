@@ -37,8 +37,6 @@
             <td>
                 <a href="#" title="edit" class="badge rounded-pill text-bg-success" data-bs-toggle="modal" data-bs-target="#modalEdit<?= $row["id"] ?>"><i class="bi bi-pencil"></i></a>
                 <a href="#" title="delete" class="badge rounded-pill text-bg-danger" data-bs-toggle="modal" data-bs-target="#modalHapus<?= $row["id"] ?>"><i class="bi bi-x-circle"></i></a>
-            </td>
-    </tr>
 
         <!-- Awal Modal Edit -->
         <div class="modal fade" id="modalEdit<?= $row["id"] ?>" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
@@ -84,15 +82,15 @@
                             <input type="submit" value="simpan" name="simpan" class="btn btn-primary">
                         </div>
                     </form>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Akhir Modal Edit -->
+                    </div>
+                </div>
+            </div>
+            <!-- Akhir Modal Edit -->
 
-                            <!-- Awal Modal Hapus -->
-                            <div class="modal fade" id="modalHapus<?= $row["id"] ?>" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
-                                <div class="modal-dialog">
-                                    <div class="modal-content">
+        <!-- Awal Modal Hapus -->
+        <div class="modal fade" id="modalHapus<?= $row["id"] ?>" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
                     <div class="modal-header">
                         <h1 class="modal-title fs-5" id="staticBackdropLabel">Konfirmasi Hapus Tutorial</h1>
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
@@ -114,6 +112,8 @@
                 </div>
             </div>
         </div>
+        </td>
+    </tr>
         <!-- Akhir Modal Hapus -->
     <?php
     }

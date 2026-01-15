@@ -184,7 +184,7 @@ VALUES (?,?,?,?,?,?)");
     $stmt->close();
     $conn->close();
 }
- 
+
 //jika tombol hapus diklik
 if (isset($_POST['hapus'])) {
     $id = $_POST['id'];

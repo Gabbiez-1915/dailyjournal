@@ -54,11 +54,15 @@ if (!isset($_SESSION["username"])) {
                     <li class="nav-item">
                         <a class="nav-link" href="admin.php?page=tutorial">Tutorial</a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admin.php?page=gallery">Gallery</a>
+                    </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle text-danger fw-bold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             <?= $_SESSION['username'] ?>
                         </a>
                         <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="admin.php?page=profile">Profile</a></li>
                             <li><a class="dropdown-item" href="logout.php">Logout</a></li>
                         </ul>
                     </li>
@@ -87,7 +91,7 @@ if (!isset($_SESSION["username"])) {
             ?>
         </div>
     </section>
-    <footer id="footer" class="text-center" style="background-color: #ddc3c3">
+    <footer id="footer" class="text-center p-3" style="background-color: #ddc3c3">
         <div>
             <a href="https://www.instagram.com/nathaniel.shalom"><i class="bi bi-instagram h3 p-3 text-dark"></i></a>
             <a href="https://x.com/Gabbiez19"><i class="bi bi-twitter-x h3 p-3 text-dark"></i></a>

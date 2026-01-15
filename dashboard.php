@@ -40,7 +40,7 @@ if (!empty($row_user['foto']) && file_exists('assets/img/' . $row_user['foto']))
 </div>
 
 <div class="row row-cols-1 row-cols-md-4 g-4 justify-content-center pt-4">
-    <div class="col">
+    <div class="col text-center">
         <div class="card border border-danger mb-3 shadow" style="max-width: 18rem;">
             <div class="card-body">
                 <div class="d-flex justify-content-between">
@@ -54,7 +54,7 @@ if (!empty($row_user['foto']) && file_exists('assets/img/' . $row_user['foto']))
             </div>
         </div>
     </div> 
-    <div class="col">
+    <div class="col text-center">
         <div class="card border border-danger mb-3 shadow" style="max-width: 18rem;">
             <div class="card-body">
                 <div class="d-flex justify-content-between">
@@ -68,7 +68,7 @@ if (!empty($row_user['foto']) && file_exists('assets/img/' . $row_user['foto']))
             </div>
         </div>
     </div> 
-    <div class="col">
+    <div class="col text-center">
         <div class="card border border-danger mb-3 shadow" style="max-width: 18rem;">
             <div class="card-body">
                 <div class="d-flex justify-content-between">

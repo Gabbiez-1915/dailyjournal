@@ -63,6 +63,7 @@ if (!isset($_SESSION["username"])) {
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="admin.php?page=profile">Profile</a></li>
+                            <li><a class="dropdown-item" href="index.php">Halaman Utama</a></li>
                             <li><a class="dropdown-item" href="logout.php">Logout</a></li>
                         </ul>
                     </li>
@@ -80,7 +81,7 @@ if (!isset($_SESSION["username"])) {
             }
             ?>
 
-            <h4 class="lead display-6 pb-2 border-bottom border-danger-subtle"><?= ucfirst($page) ?></h4>
+            <h4 class="lead display-6 pb-2 border-bottom border-danger-subtle"><strong><?= ucfirst($page) ?></strong></h4>
 
             <?php
             if (file_exists($page . ".php")) {

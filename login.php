@@ -59,6 +59,10 @@ if(isset($_SESSION["username"])){
                             <div class="text-center my-3 d-grid">
                                 <button class="btn btn-danger rounded-4">Login</button>
                             </div>
+                            <div>
+                                <a href="index.php" class="text-decoration-none text-dark">
+                                <i class="bi bi-arrow-left"></i>back</a>
+                            </div>
                             <p id="errorMsg" class="text-danger"></p>
                         </form>
                     </div>

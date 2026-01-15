@@ -491,15 +491,9 @@ include "koneksi.php";
                   data-bs-parent="#accordionExample"
                 >
                   <div class="accordion-body">
-                    <strong>This is the first item’s accordion body.</strong> It
-                    is shown by default, until the collapse plugin adds the
-                    appropriate classes that we use to style each element. These
-                    classes control the overall appearance, as well as the
-                    showing and hiding via CSS transitions. You can modify any
-                    of this with custom CSS or overriding our default variables.
-                    It’s also worth noting that just about any HTML can go
-                    within the <code>.accordion-body</code>, though the
-                    transition does limit overflow.
+                    <strong>Mahasiswa aktif S1 Teknik Informatika di Universitas Dian Nuswantoro (UDINUS).</strong> <br>
+                    Saat ini sedang menempuh semester 3 dan memiliki ketertarikan mendalam pada pengembangan perangkat lunak dan teknologi informasi. 
+                    Sedang fokus membangun fundamental pemrograman yang kuat dan mencari peluang untuk mengembangkan skill teknis.
                   </div>
                 </div>
               </div>
@@ -514,7 +508,7 @@ include "koneksi.php";
                     aria-controls="collapseTwo"
                     style="background-color: #ddc3c3"
                   >
-                    SMA Negeri 1 Semarang (2024-2021)
+                    SMK NusaPutera Semarang (2024-2021)
                   </button>
                 </h2>
                 <div
@@ -523,15 +517,10 @@ include "koneksi.php";
                   data-bs-parent="#accordionExample"
                 >
                   <div class="accordion-body">
-                    <strong>This is the second item’s accordion body.</strong>
-                    It is hidden by default, until the collapse plugin adds the
-                    appropriate classes that we use to style each element. These
-                    classes control the overall appearance, as well as the
-                    showing and hiding via CSS transitions. You can modify any
-                    of this with custom CSS or overriding our default variables.
-                    It’s also worth noting that just about any HTML can go
-                    within the <code>.accordion-body</code>, though the
-                    transition does limit overflow.
+                    <strong>Lulusan SMK NusaPutera 1 Semarang jurusan Teknik Komputer dan Jaringan (TKJ).</strong> <br>
+                    Memiliki bekal keahlian praktis dalam perakitan komputer, instalasi jaringan (LAN/WAN), 
+                    konfigurasi Mikrotik, serta troubleshooting hardware dan software. 
+                    Terbiasa bekerja dengan perangkat jaringan dan infrastruktur IT dasar.
                   </div>
                 </div>
               </div>
@@ -546,7 +535,7 @@ include "koneksi.php";
                     aria-controls="collapseThree"
                     style="background-color: #ddc3c3"
                   >
-                    SMP Negeri 2 Semarang (2021-2018)
+                    SMPK Yoris Semarang (2021-2018)
                   </button>
                 </h2>
                 <div
@@ -555,15 +544,10 @@ include "koneksi.php";
                   data-bs-parent="#accordionExample"
                 >
                   <div class="accordion-body">
-                    <strong>This is the third item’s accordion body.</strong> It
-                    is hidden by default, until the collapse plugin adds the
-                    appropriate classes that we use to style each element. These
-                    classes control the overall appearance, as well as the
-                    showing and hiding via CSS transitions. You can modify any
-                    of this with custom CSS or overriding our default variables.
-                    It’s also worth noting that just about any HTML can go
-                    within the <code>.accordion-body</code>, though the
-                    transition does limit overflow.
+                    <strong>Menyelesaikan pendidikan menengah pertama di SMP Yoris Semarang. </strong> <br>
+                    Selama tiga tahun menimba ilmu di sekolah yang berlokasi di Jl. Siwalan ini lebih tepatnya belakang gereja Atmodirono, 
+                    saya membangun fondasi akademik yang disiplin serta aktif berpartisipasi dalam kegiatan sekolah. 
+                    Masa ini menjadi pembentukan karakter awal sebelum saya melanjutkan pendidikan ke jenjang kejuruan.
                   </div>
                 </div>
               </div>

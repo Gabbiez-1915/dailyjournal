@@ -52,7 +52,7 @@ if(isset($_SESSION["username"])){
                             <input
                                 type="password"
                                 name="pass"
-                                id="pass"
+                                id="inputPassword5"
                                 class="form-control my-4 py-2 rounded-4"
                                 placeholder="Password"
                             />
